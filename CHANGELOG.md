@@ -1,3 +1,15 @@
+# v1.1.1 (Wed Dec 02 2026)
+
+#### 🐛 Bug Fix
+
+- [FPSD-452] Adjust height for dropdowns in column layouts to include borders [#18](https://github.com/SFDigitalServices/fillout-theme/pull/18) ([@jackieyoungsfgov](https://github.com/jackieyoungsfgov))
+
+#### Authors: 1
+
+- Jackie ([@jackieyoungsfgov](https://github.com/jackieyoungsfgov))
+
+---
+
 # v1.1.0 (Mon Nov 23 2026)
 
 #### 🚀 Enhancement
